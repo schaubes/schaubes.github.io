@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{Nn as e,Yt as t,in as n,tn as r}from"#entry";function i(i){let a=n(),{locales:o}=t(),s=e(()=>a.content?.[i]??{}),c=e(()=>o.value.map(r)),l=e(()=>{let e={};for(let[t,n]of Object.entries(s.value))for(let[r,i]of Object.entries(n))(e[r]??={})[i]=t;return e}),u=(e,t=e)=>{let n=s.value[e]??{};return{key:e,...Object.fromEntries(c.value.map(e=>[e,n[e]??t]))}};return{entries:s,getSlugs:u,getBySlug:(e,t)=>{let n=l.value[t]?.[e];return u(n??e,e)}}}export{i as t};

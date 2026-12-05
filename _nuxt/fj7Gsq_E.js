@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{Fn as e,Sr as t,ar as n,cr as r}from"#entry";import{n as i,t as a}from"./B5hlG4IE.js";var o={};function s(a,o){return n(),e(i,{class:`min-h-screen`},{default:t(()=>[r(a.$slots,`default`)]),_:3})}var c=a(o,[[`render`,s]]);export{c as default};
