@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{Ln as e,sr as t,ur as n,wr as r}from"#entry";import{n as i,t as a}from"./BI_h_YFV.js";var o={};function s(a,o){return t(),e(i,{class:`min-h-screen`},{default:r(()=>[n(a.$slots,`default`)]),_:3})}var c=a(o,[[`render`,s]]);export{c as default};
