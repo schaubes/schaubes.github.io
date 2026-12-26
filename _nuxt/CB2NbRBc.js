@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{Er as e,fr as t,lr as n,zn as r}from"#entry";import{n as i,t as a}from"./KA37-LPS.js";var o=a({},[[`render`,function(a,o){return n(),r(i,{class:`min-h-screen`},{default:e(()=>[t(a.$slots,`default`)]),_:3})}]]);export{o as default};
